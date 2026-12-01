@@ -1,0 +1,1651 @@
+[
+ {
+  "topic": "Articles",
+  "prompt": "She is ___ honest person.",
+  "answer": "an",
+  "options": [
+   "a",
+   "an",
+   "the"
+  ],
+  "explain": "Use 'an' before a vowel sound. 'Honest' starts with a silent h, so it sounds like 'on-est'."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "He wants to be ___ engineer.",
+  "answer": "an",
+  "options": [
+   "a",
+   "an",
+   "the"
+  ],
+  "explain": "'Engineer' starts with a vowel sound."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "I'm studying at ___ university in Pune.",
+  "answer": "a",
+  "options": [
+   "a",
+   "an",
+   "the"
+  ],
+  "explain": "'University' starts with a 'yoo' sound (a consonant sound), so use 'a'."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "___ sun rises in the east.",
+  "answer": "The",
+  "options": [
+   "A",
+   "An",
+   "The"
+  ],
+  "explain": "Use 'the' for things that are unique — there is only one sun."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "I saw a dog. ___ dog was very friendly.",
+  "answer": "The",
+  "options": [
+   "A",
+   "The",
+   "—"
+  ],
+  "explain": "First mention: 'a'. When we talk about it again: 'the'."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "She plays ___ guitar beautifully.",
+  "answer": "the",
+  "options": [
+   "a",
+   "the",
+   "—"
+  ],
+  "explain": "We use 'the' with musical instruments: play the piano, play the guitar."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "I love ___ music.",
+  "answer": "—",
+  "options": [
+   "a",
+   "the",
+   "—"
+  ],
+  "explain": "No article when talking about something in general (music, life, love)."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "He goes to ___ work by bus.",
+  "answer": "—",
+  "options": [
+   "a",
+   "the",
+   "—"
+  ],
+  "explain": "We say 'go to work', 'go to school', 'go to bed' — no article."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "It takes ___ hour to get there.",
+  "answer": "an",
+  "options": [
+   "a",
+   "an",
+   "the"
+  ],
+  "explain": "'Hour' has a silent h — it starts with a vowel sound."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "Mount Everest is ___ highest mountain in the world.",
+  "answer": "the",
+  "options": [
+   "a",
+   "the",
+   "—"
+  ],
+  "explain": "Use 'the' with superlatives: the best, the highest."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "She's ___ European writer.",
+  "answer": "a",
+  "options": [
+   "a",
+   "an",
+   "the"
+  ],
+  "explain": "'European' starts with a 'yoo' sound, so use 'a'."
+ },
+ {
+  "topic": "Articles",
+  "prompt": "Can you pass me ___ salt, please?",
+  "answer": "the",
+  "options": [
+   "a",
+   "the",
+   "—"
+  ],
+  "explain": "Both people know which salt — the one on the table."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "I was born ___ 1995.",
+  "answer": "in",
+  "options": [
+   "in",
+   "on",
+   "at"
+  ],
+  "explain": "'In' for years, months and seasons."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "The meeting is ___ Monday.",
+  "answer": "on",
+  "options": [
+   "in",
+   "on",
+   "at"
+  ],
+  "explain": "'On' for days and dates."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "The train leaves ___ 7:30.",
+  "answer": "at",
+  "options": [
+   "in",
+   "on",
+   "at"
+  ],
+  "explain": "'At' for clock times."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "I'll see you ___ the weekend.",
+  "answer": "at",
+  "options": [
+   "in",
+   "on",
+   "at"
+  ],
+  "explain": "British English: 'at the weekend'. American English also says 'on the weekend'."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "She's good ___ maths.",
+  "answer": "at",
+  "options": [
+   "in",
+   "at",
+   "on"
+  ],
+  "explain": "We say 'good at' something."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "I'm interested ___ photography.",
+  "answer": "in",
+  "options": [
+   "in",
+   "on",
+   "about"
+  ],
+  "explain": "'Interested in' is a fixed pair."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "It depends ___ the weather.",
+  "answer": "on",
+  "options": [
+   "of",
+   "on",
+   "from"
+  ],
+  "explain": "'Depend on' is a fixed pair."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "I'm afraid ___ spiders.",
+  "answer": "of",
+  "options": [
+   "from",
+   "of",
+   "with"
+  ],
+  "explain": "'Afraid of' is a fixed pair."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "She's married ___ a doctor.",
+  "answer": "to",
+  "options": [
+   "with",
+   "to",
+   "by"
+  ],
+  "explain": "We say 'married to' someone, not 'married with'."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "We arrived ___ the airport early.",
+  "answer": "at",
+  "options": [
+   "to",
+   "at",
+   "in"
+  ],
+  "explain": "'Arrive at' a place (building, airport); 'arrive in' a city or country. Never 'arrive to'."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "We arrived ___ London at midnight.",
+  "answer": "in",
+  "options": [
+   "to",
+   "at",
+   "in"
+  ],
+  "explain": "'Arrive in' a city or country."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "I've been waiting ___ two hours.",
+  "answer": "for",
+  "options": [
+   "since",
+   "for",
+   "from"
+  ],
+  "explain": "'For' + a period of time; 'since' + a starting point."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "I've lived here ___ 2018.",
+  "answer": "since",
+  "options": [
+   "since",
+   "for",
+   "from"
+  ],
+  "explain": "'Since' + a point in time."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "The book is ___ the table.",
+  "answer": "on",
+  "options": [
+   "on",
+   "in",
+   "at"
+  ],
+  "explain": "'On' a surface."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "He's ___ the bus right now.",
+  "answer": "on",
+  "options": [
+   "in",
+   "on",
+   "at"
+  ],
+  "explain": "'On' buses, trains and planes; 'in' cars and taxis."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "She got ___ the car and drove away.",
+  "answer": "into",
+  "options": [
+   "on",
+   "into",
+   "at"
+  ],
+  "explain": "'Get into' a car; 'get on' a bus."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "Congratulations ___ your promotion!",
+  "answer": "on",
+  "options": [
+   "for",
+   "on",
+   "about"
+  ],
+  "explain": "'Congratulations on' something."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "I'm tired ___ waiting.",
+  "answer": "of",
+  "options": [
+   "of",
+   "from",
+   "with"
+  ],
+  "explain": "'Tired of' = bored or annoyed by something."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "This bag is different ___ mine.",
+  "answer": "from",
+  "options": [
+   "than",
+   "from",
+   "with"
+  ],
+  "explain": "'Different from' is the standard form."
+ },
+ {
+  "topic": "Prepositions",
+  "prompt": "Please reply ___ my email.",
+  "answer": "to",
+  "options": [
+   "to",
+   "for",
+   "—"
+  ],
+  "explain": "'Reply to' something."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "She ___ to the office every day.",
+  "answer": "goes",
+  "options": [
+   "go",
+   "goes",
+   "is going"
+  ],
+  "explain": "Present simple for habits; add -s/-es for he/she/it."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "Look! It ___.",
+  "answer": "is raining",
+  "options": [
+   "rains",
+   "is raining",
+   "rained"
+  ],
+  "explain": "Present continuous for something happening now."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "I ___ him yesterday.",
+  "answer": "saw",
+  "options": [
+   "have seen",
+   "saw",
+   "see"
+  ],
+  "explain": "Past simple with finished time words like 'yesterday'."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "I ___ this movie three times.",
+  "answer": "have seen",
+  "options": [
+   "saw",
+   "have seen",
+   "see"
+  ],
+  "explain": "Present perfect for experiences up to now (no specific time)."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "She ___ here since morning.",
+  "answer": "has been",
+  "options": [
+   "is",
+   "was",
+   "has been"
+  ],
+  "explain": "Present perfect with 'since' for a situation that continues to now."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "When I arrived, they ___ dinner.",
+  "answer": "were having",
+  "options": [
+   "had",
+   "were having",
+   "have"
+  ],
+  "explain": "Past continuous for an action in progress when something else happened."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "By the time we got there, the film ___.",
+  "answer": "had started",
+  "options": [
+   "started",
+   "has started",
+   "had started"
+  ],
+  "explain": "Past perfect for the earlier of two past actions."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "I ___ you tomorrow.",
+  "answer": "will call",
+  "options": [
+   "call",
+   "will call",
+   "called"
+  ],
+  "explain": "'Will' for future decisions and promises."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "Look at those clouds. It ___ rain.",
+  "answer": "is going to",
+  "options": [
+   "will",
+   "is going to",
+   "rains"
+  ],
+  "explain": "'Going to' for predictions based on what you can see now."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "We ___ dinner with friends this Saturday.",
+  "answer": "are having",
+  "options": [
+   "have",
+   "are having",
+   "had"
+  ],
+  "explain": "Present continuous for fixed future plans."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "I ___ for this company for five years now.",
+  "answer": "have been working",
+  "options": [
+   "work",
+   "am working",
+   "have been working"
+  ],
+  "explain": "Present perfect continuous for an action that started in the past and continues now."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "Did you ___ the email?",
+  "answer": "send",
+  "options": [
+   "send",
+   "sent",
+   "sending"
+  ],
+  "explain": "After 'did', use the base form of the verb."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "He didn't ___ anything.",
+  "answer": "say",
+  "options": [
+   "said",
+   "say",
+   "says"
+  ],
+  "explain": "After 'didn't', use the base form."
+ },
+ {
+  "topic": "Tenses",
+  "prompt": "The train ___ at 9 p.m. tonight.",
+  "answer": "leaves",
+  "options": [
+   "leaves",
+   "will leaving",
+   "left"
+  ],
+  "explain": "Present simple for timetables and schedules."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "Everyone ___ here.",
+  "answer": "is",
+  "options": [
+   "is",
+   "are"
+  ],
+  "explain": "'Everyone', 'everybody', 'someone' take a singular verb."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "The news ___ good today.",
+  "answer": "is",
+  "options": [
+   "is",
+   "are"
+  ],
+  "explain": "'News' is uncountable and singular."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "One of my friends ___ a doctor.",
+  "answer": "is",
+  "options": [
+   "is",
+   "are"
+  ],
+  "explain": "The subject is 'one', so use a singular verb."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "My jeans ___ too tight.",
+  "answer": "are",
+  "options": [
+   "is",
+   "are"
+  ],
+  "explain": "Jeans, trousers, glasses and scissors are plural."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "Neither of them ___ ready.",
+  "answer": "is",
+  "options": [
+   "is",
+   "are"
+  ],
+  "explain": "In careful English, 'neither of' takes a singular verb."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "The police ___ investigating the case.",
+  "answer": "are",
+  "options": [
+   "is",
+   "are"
+  ],
+  "explain": "'Police' is always plural."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "There ___ a lot of people at the party.",
+  "answer": "were",
+  "options": [
+   "was",
+   "were"
+  ],
+  "explain": "'A lot of people' is plural."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "Mathematics ___ my favourite subject.",
+  "answer": "is",
+  "options": [
+   "is",
+   "are"
+  ],
+  "explain": "Subjects ending in -ics (maths, physics) are singular."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "He ___ a car.",
+  "answer": "doesn't have",
+  "options": [
+   "don't have",
+   "doesn't have",
+   "haven't"
+  ],
+  "explain": "He/she/it + doesn't + base verb."
+ },
+ {
+  "topic": "Agreement",
+  "prompt": "Each student ___ a laptop.",
+  "answer": "has",
+  "options": [
+   "has",
+   "have"
+  ],
+  "explain": "'Each' takes a singular verb."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "I ___ two brothers.",
+  "answer": "have",
+  "options": [
+   "have",
+   "am having"
+  ],
+  "explain": "'Have' for possession doesn't use the -ing form. Say 'I have two brothers', not 'I am having'."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "Let's discuss ___ the problem.",
+  "answer": "—",
+  "options": [
+   "about",
+   "on",
+   "—"
+  ],
+  "explain": "'Discuss' doesn't need a preposition: 'discuss the problem', not 'discuss about'."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "Please ___ the book by Friday.",
+  "answer": "return",
+  "options": [
+   "return",
+   "return back"
+  ],
+  "explain": "'Return' already means 'go/give back'. 'Return back' repeats the idea."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "He is my ___.",
+  "answer": "cousin",
+  "options": [
+   "cousin",
+   "cousin brother"
+  ],
+  "explain": "In English, 'cousin' is used for both male and female cousins."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "I ___ my exam last week.",
+  "answer": "took",
+  "options": [
+   "took",
+   "gave"
+  ],
+  "explain": "Students 'take' or 'sit' an exam. Teachers 'give' or 'set' an exam."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "Can you ___ me at the station?",
+  "answer": "pick me up",
+  "options": [
+   "pick me up",
+   "pick me"
+  ],
+  "explain": "The phrasal verb is 'pick up': 'pick me up at the station'."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "She ___ the meeting to 3 p.m. (made it earlier)",
+  "answer": "brought forward",
+  "options": [
+   "preponed",
+   "brought forward"
+  ],
+  "explain": "'Prepone' is used in India, but international English says 'bring forward'."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "Sir, I have a ___ about question five. (You want to ask something.)",
+  "answer": "question",
+  "options": [
+   "doubt",
+   "question"
+  ],
+  "explain": "When you want to ask something, say 'I have a question'. 'Doubt' means uncertainty or disbelief."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "I've been ___ English for two years.",
+  "answer": "learning",
+  "options": [
+   "learning",
+   "learn",
+   "learnt"
+  ],
+  "explain": "Present perfect continuous: have been + -ing, for something that started in the past and continues now."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "My father ___ in a bank.",
+  "answer": "works",
+  "options": [
+   "works",
+   "is working"
+  ],
+  "explain": "Present simple for permanent situations."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "I'll ___ you once I reach home.",
+  "answer": "call",
+  "options": [
+   "call",
+   "revert"
+  ],
+  "explain": "'Revert' means 'go back to a previous state'. To reply, say 'get back to you' or 'call you'."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "Excuse me, what's ___ name?",
+  "answer": "your",
+  "options": [
+   "your",
+   "your good"
+  ],
+  "explain": "'Good name' is Indian English. Simply ask 'What's your name?'"
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "He ___ the bill.",
+  "answer": "paid",
+  "options": [
+   "paid",
+   "payed"
+  ],
+  "explain": "The past tense of 'pay' is 'paid'."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "I ___ to the market yesterday.",
+  "answer": "went",
+  "options": [
+   "went",
+   "goed",
+   "gone"
+  ],
+  "explain": "'Go' is irregular: go – went – gone."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "She ___ me to come early.",
+  "answer": "told",
+  "options": [
+   "told",
+   "said"
+  ],
+  "explain": "'Tell someone to do something'. 'Say' isn't followed directly by a person."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "I am ___ for your reply.",
+  "answer": "waiting",
+  "options": [
+   "waiting",
+   "awaiting"
+  ],
+  "explain": "'Wait for' or 'await' (no 'for'). 'Awaiting for' is wrong."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "Hi, ___ Ravi. I work in sales.",
+  "answer": "I'm",
+  "options": [
+   "myself",
+   "I'm"
+  ],
+  "explain": "Introduce yourself with 'I'm Ravi' or 'My name is Ravi'."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "He gave me a lot of ___.",
+  "answer": "information",
+  "options": [
+   "information",
+   "informations"
+  ],
+  "explain": "'Information' is uncountable — no plural."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "We bought new ___ for the flat.",
+  "answer": "furniture",
+  "options": [
+   "furniture",
+   "furnitures"
+  ],
+  "explain": "'Furniture' is uncountable."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "Where ___ you from?",
+  "answer": "are",
+  "options": [
+   "are",
+   "do"
+  ],
+  "explain": "'Where are you from?' uses the verb 'be'."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "I ___ the answer.",
+  "answer": "know",
+  "options": [
+   "know",
+   "am knowing"
+  ],
+  "explain": "State verbs (know, like, want, believe) are not usually used in the -ing form."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "I'm ___ hungry.",
+  "answer": "very",
+  "options": [
+   "very",
+   "much"
+  ],
+  "explain": "Use 'very' before adjectives. 'Much' goes with comparatives (much better)."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "Can you ___ me the way to the bank?",
+  "answer": "show",
+  "options": [
+   "show",
+   "say"
+  ],
+  "explain": "'Show/tell me the way'. 'Say me' is not correct."
+ },
+ {
+  "topic": "Common mistakes",
+  "prompt": "I ___ my homework.",
+  "answer": "did",
+  "options": [
+   "did",
+   "made"
+  ],
+  "explain": "We 'do' homework."
+ },
+ {
+  "topic": "Questions",
+  "prompt": "Where ___ she live?",
+  "answer": "does",
+  "options": [
+   "do",
+   "does",
+   "is"
+  ],
+  "explain": "Present simple questions: do/does + subject + base verb."
+ },
+ {
+  "topic": "Questions",
+  "prompt": "What time ___ the shop open?",
+  "answer": "does",
+  "options": [
+   "do",
+   "does",
+   "is"
+  ],
+  "explain": "'The shop' = it, so use 'does'."
+ },
+ {
+  "topic": "Questions",
+  "prompt": "Can you tell me where ___?",
+  "answer": "the station is",
+  "options": [
+   "is the station",
+   "the station is"
+  ],
+  "explain": "In indirect questions, use normal word order: 'where the station is'."
+ },
+ {
+  "topic": "Questions",
+  "prompt": "You're coming tomorrow, ___?",
+  "answer": "aren't you",
+  "options": [
+   "isn't it",
+   "aren't you",
+   "don't you"
+  ],
+  "explain": "Question tags repeat the auxiliary: you're → aren't you? ('Isn't it?' only works with 'it is'.)"
+ },
+ {
+  "topic": "Questions",
+  "prompt": "She can swim, ___?",
+  "answer": "can't she",
+  "options": [
+   "can't she",
+   "isn't it",
+   "doesn't she"
+  ],
+  "explain": "Positive sentence → negative tag with the same auxiliary."
+ },
+ {
+  "topic": "Questions",
+  "prompt": "How ___ does this cost?",
+  "answer": "much",
+  "options": [
+   "much",
+   "many"
+  ],
+  "explain": "'How much' for money and uncountable nouns."
+ },
+ {
+  "topic": "Questions",
+  "prompt": "How ___ people came?",
+  "answer": "many",
+  "options": [
+   "much",
+   "many"
+  ],
+  "explain": "'How many' for countable nouns."
+ },
+ {
+  "topic": "Questions",
+  "prompt": "___ did you go last weekend?",
+  "answer": "Where",
+  "options": [
+   "Where",
+   "What",
+   "Who"
+  ],
+  "explain": "'Where' asks about place."
+ },
+ {
+  "topic": "Questions",
+  "prompt": "Why ___ you late?",
+  "answer": "were",
+  "options": [
+   "did",
+   "were",
+   "was"
+  ],
+  "explain": "'You were late' → 'Why were you late?'"
+ },
+ {
+  "topic": "Conditionals",
+  "prompt": "If it rains, we ___ at home.",
+  "answer": "will stay",
+  "options": [
+   "will stay",
+   "would stay",
+   "stayed"
+  ],
+  "explain": "First conditional: If + present, will + verb (real possibility)."
+ },
+ {
+  "topic": "Conditionals",
+  "prompt": "If I ___ rich, I would travel the world.",
+  "answer": "were",
+  "options": [
+   "am",
+   "were",
+   "will be"
+  ],
+  "explain": "Second conditional: If + past, would + verb (imaginary situation). 'If I were' is preferred."
+ },
+ {
+  "topic": "Conditionals",
+  "prompt": "If you heat ice, it ___.",
+  "answer": "melts",
+  "options": [
+   "melts",
+   "will melt",
+   "melted"
+  ],
+  "explain": "Zero conditional for facts: If + present, present."
+ },
+ {
+  "topic": "Conditionals",
+  "prompt": "If I had known, I ___ you.",
+  "answer": "would have told",
+  "options": [
+   "would tell",
+   "will tell",
+   "would have told"
+  ],
+  "explain": "Third conditional: If + past perfect, would have + past participle (past regrets)."
+ },
+ {
+  "topic": "Conditionals",
+  "prompt": "I wish I ___ more time.",
+  "answer": "had",
+  "options": [
+   "have",
+   "had",
+   "will have"
+  ],
+  "explain": "'Wish' + past simple for present wishes."
+ },
+ {
+  "topic": "Conditionals",
+  "prompt": "Unless you hurry, you ___ the bus.",
+  "answer": "will miss",
+  "options": [
+   "will miss",
+   "miss",
+   "would miss"
+  ],
+  "explain": "'Unless' = 'if not'. First conditional pattern."
+ },
+ {
+  "topic": "Modals",
+  "prompt": "You ___ wear a seatbelt. It's the law.",
+  "answer": "must",
+  "options": [
+   "must",
+   "might",
+   "could"
+  ],
+  "explain": "'Must' for strong obligation."
+ },
+ {
+  "topic": "Modals",
+  "prompt": "You ___ see a doctor about that cough.",
+  "answer": "should",
+  "options": [
+   "should",
+   "must not",
+   "can"
+  ],
+  "explain": "'Should' for advice."
+ },
+ {
+  "topic": "Modals",
+  "prompt": "You ___ smoke here. It's not allowed.",
+  "answer": "mustn't",
+  "options": [
+   "mustn't",
+   "don't have to",
+   "needn't"
+  ],
+  "explain": "'Mustn't' = it is forbidden. 'Don't have to' = it isn't necessary."
+ },
+ {
+  "topic": "Modals",
+  "prompt": "Tomorrow is Sunday. You ___ go to work.",
+  "answer": "don't have to",
+  "options": [
+   "mustn't",
+   "don't have to",
+   "can't"
+  ],
+  "explain": "'Don't have to' = not necessary (but you can if you want)."
+ },
+ {
+  "topic": "Modals",
+  "prompt": "___ I open the window?",
+  "answer": "Shall",
+  "options": [
+   "Shall",
+   "Will",
+   "Must"
+  ],
+  "explain": "'Shall I…?' to offer to do something."
+ },
+ {
+  "topic": "Modals",
+  "prompt": "She ___ be at home — her car is outside.",
+  "answer": "must",
+  "options": [
+   "must",
+   "can't",
+   "should"
+  ],
+  "explain": "'Must' for a confident guess based on evidence."
+ },
+ {
+  "topic": "Modals",
+  "prompt": "He ___ be the thief — he was with me all night.",
+  "answer": "can't",
+  "options": [
+   "must",
+   "can't",
+   "might"
+  ],
+  "explain": "'Can't' when you're sure something is impossible."
+ },
+ {
+  "topic": "Modals",
+  "prompt": "___ you help me with this bag, please?",
+  "answer": "Could",
+  "options": [
+   "Could",
+   "Should",
+   "Must"
+  ],
+  "explain": "'Could you…?' is a polite request."
+ },
+ {
+  "topic": "Modals",
+  "prompt": "When I was young, I ___ run very fast.",
+  "answer": "could",
+  "options": [
+   "can",
+   "could",
+   "might"
+  ],
+  "explain": "'Could' for ability in the past."
+ },
+ {
+  "topic": "Countable & uncountable",
+  "prompt": "How ___ water do you drink a day?",
+  "answer": "much",
+  "options": [
+   "much",
+   "many"
+  ],
+  "explain": "Water is uncountable → 'much'."
+ },
+ {
+  "topic": "Countable & uncountable",
+  "prompt": "There isn't ___ milk left.",
+  "answer": "any",
+  "options": [
+   "some",
+   "any"
+  ],
+  "explain": "'Any' in negatives and questions; 'some' in positive sentences."
+ },
+ {
+  "topic": "Countable & uncountable",
+  "prompt": "Would you like ___ tea?",
+  "answer": "some",
+  "options": [
+   "some",
+   "any"
+  ],
+  "explain": "'Some' in offers and requests."
+ },
+ {
+  "topic": "Countable & uncountable",
+  "prompt": "I have ___ friends in Mumbai.",
+  "answer": "a few",
+  "options": [
+   "a few",
+   "a little"
+  ],
+  "explain": "'A few' with countable nouns; 'a little' with uncountable."
+ },
+ {
+  "topic": "Countable & uncountable",
+  "prompt": "Add ___ sugar to the tea.",
+  "answer": "a little",
+  "options": [
+   "a few",
+   "a little"
+  ],
+  "explain": "Sugar is uncountable → 'a little'."
+ },
+ {
+  "topic": "Countable & uncountable",
+  "prompt": "Can you give me some ___?",
+  "answer": "advice",
+  "options": [
+   "advice",
+   "advices"
+  ],
+  "explain": "'Advice' is uncountable."
+ },
+ {
+  "topic": "Countable & uncountable",
+  "prompt": "I have a lot of ___ to carry.",
+  "answer": "luggage",
+  "options": [
+   "luggage",
+   "luggages"
+  ],
+  "explain": "'Luggage' and 'baggage' are uncountable."
+ },
+ {
+  "topic": "Countable & uncountable",
+  "prompt": "She has long black ___.",
+  "answer": "hair",
+  "options": [
+   "hair",
+   "hairs"
+  ],
+  "explain": "'Hair' on your head is uncountable."
+ },
+ {
+  "topic": "Comparatives",
+  "prompt": "This road is ___ than the highway.",
+  "answer": "narrower",
+  "options": [
+   "narrower",
+   "more narrow",
+   "most narrow"
+  ],
+  "explain": "Two-syllable adjectives ending in -er/-ow often add -er."
+ },
+ {
+  "topic": "Comparatives",
+  "prompt": "She is ___ than her sister.",
+  "answer": "more intelligent",
+  "options": [
+   "intelligenter",
+   "more intelligent",
+   "most intelligent"
+  ],
+  "explain": "Long adjectives use 'more'."
+ },
+ {
+  "topic": "Comparatives",
+  "prompt": "This is the ___ day of my life.",
+  "answer": "best",
+  "options": [
+   "better",
+   "best",
+   "goodest"
+  ],
+  "explain": "good – better – best."
+ },
+ {
+  "topic": "Comparatives",
+  "prompt": "My cold is ___ today.",
+  "answer": "worse",
+  "options": [
+   "badder",
+   "worse",
+   "worst"
+  ],
+  "explain": "bad – worse – worst."
+ },
+ {
+  "topic": "Comparatives",
+  "prompt": "He's not as tall ___ his brother.",
+  "answer": "as",
+  "options": [
+   "than",
+   "as",
+   "like"
+  ],
+  "explain": "'As … as' for equal comparison."
+ },
+ {
+  "topic": "Comparatives",
+  "prompt": "It's getting ___ and colder.",
+  "answer": "colder",
+  "options": [
+   "cold",
+   "colder",
+   "coldest"
+  ],
+  "explain": "'Comparative and comparative' shows something changing."
+ },
+ {
+  "topic": "Comparatives",
+  "prompt": "The ___ you practise, the better you get.",
+  "answer": "more",
+  "options": [
+   "more",
+   "most",
+   "much"
+  ],
+  "explain": "'The more…, the better…' pattern."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "I enjoy ___ books.",
+  "answer": "reading",
+  "options": [
+   "reading",
+   "to read"
+  ],
+  "explain": "'Enjoy' is followed by -ing."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "I want ___ a new phone.",
+  "answer": "to buy",
+  "options": [
+   "buying",
+   "to buy"
+  ],
+  "explain": "'Want' is followed by 'to' + verb."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "She decided ___ the job.",
+  "answer": "to take",
+  "options": [
+   "taking",
+   "to take"
+  ],
+  "explain": "'Decide' + to + verb."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "Would you mind ___ the door?",
+  "answer": "closing",
+  "options": [
+   "closing",
+   "to close"
+  ],
+  "explain": "'Mind' + -ing."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "I'm looking forward to ___ you.",
+  "answer": "meeting",
+  "options": [
+   "meet",
+   "meeting"
+  ],
+  "explain": "In 'look forward to', 'to' is a preposition, so use -ing."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "He stopped ___ two years ago. (He doesn't smoke now.)",
+  "answer": "smoking",
+  "options": [
+   "smoking",
+   "to smoke"
+  ],
+  "explain": "'Stop + -ing' = quit an activity. 'Stop + to' = stop in order to do something."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "Don't forget ___ the lights off.",
+  "answer": "to turn",
+  "options": [
+   "turning",
+   "to turn"
+  ],
+  "explain": "'Forget to do' = forget a task you should do."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "I'm used to ___ up early.",
+  "answer": "getting",
+  "options": [
+   "get",
+   "getting"
+  ],
+  "explain": "'Be used to' + -ing = be accustomed to."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "I used to ___ in Delhi.",
+  "answer": "live",
+  "options": [
+   "live",
+   "living"
+  ],
+  "explain": "'Used to' + base verb = a past habit or state."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "Let me ___ you.",
+  "answer": "help",
+  "options": [
+   "help",
+   "to help"
+  ],
+  "explain": "'Let' and 'make' are followed by the base verb (no 'to')."
+ },
+ {
+  "topic": "Gerunds & infinitives",
+  "prompt": "It's worth ___ the museum.",
+  "answer": "visiting",
+  "options": [
+   "visiting",
+   "to visit"
+  ],
+  "explain": "'Worth' + -ing."
+ },
+ {
+  "topic": "Passive voice",
+  "prompt": "The bridge ___ in 1990.",
+  "answer": "was built",
+  "options": [
+   "built",
+   "was built",
+   "has built"
+  ],
+  "explain": "Passive: be + past participle. The bridge didn't build itself."
+ },
+ {
+  "topic": "Passive voice",
+  "prompt": "English ___ all over the world.",
+  "answer": "is spoken",
+  "options": [
+   "speaks",
+   "is spoken",
+   "is speaking"
+  ],
+  "explain": "Present simple passive: is/are + past participle."
+ },
+ {
+  "topic": "Passive voice",
+  "prompt": "My phone ___ yesterday.",
+  "answer": "was stolen",
+  "options": [
+   "stole",
+   "was stolen",
+   "was stealing"
+  ],
+  "explain": "Past simple passive."
+ },
+ {
+  "topic": "Passive voice",
+  "prompt": "The report ___ by tomorrow.",
+  "answer": "will be finished",
+  "options": [
+   "will finish",
+   "will be finished",
+   "is finishing"
+  ],
+  "explain": "Future passive: will be + past participle."
+ },
+ {
+  "topic": "Passive voice",
+  "prompt": "The house is ___ painted right now.",
+  "answer": "being",
+  "options": [
+   "been",
+   "being",
+   "be"
+  ],
+  "explain": "Present continuous passive: is being + past participle."
+ },
+ {
+  "topic": "Word order",
+  "prompt": "I ___ late for work.",
+  "answer": "am never",
+  "options": [
+   "never am",
+   "am never"
+  ],
+  "explain": "Frequency adverbs go after 'be' but before other verbs."
+ },
+ {
+  "topic": "Word order",
+  "prompt": "She ___ coffee in the morning.",
+  "answer": "always drinks",
+  "options": [
+   "drinks always",
+   "always drinks"
+  ],
+  "explain": "Frequency adverbs go before the main verb."
+ },
+ {
+  "topic": "Word order",
+  "prompt": "It's a ___ car.",
+  "answer": "beautiful old red",
+  "options": [
+   "red old beautiful",
+   "beautiful old red",
+   "old beautiful red"
+  ],
+  "explain": "Adjective order: opinion → size → age → shape → colour → origin → material."
+ },
+ {
+  "topic": "Word order",
+  "prompt": "I don't know what ___.",
+  "answer": "she wants",
+  "options": [
+   "does she want",
+   "she wants"
+  ],
+  "explain": "No question word order inside a statement."
+ },
+ {
+  "topic": "Word order",
+  "prompt": "He speaks ___.",
+  "answer": "English very well",
+  "options": [
+   "very well English",
+   "English very well"
+  ],
+  "explain": "Don't put an adverb between a verb and its object."
+ },
+ {
+  "topic": "Reported speech",
+  "prompt": "He said, \"I am tired.\" → He said that he ___ tired.",
+  "answer": "was",
+  "options": [
+   "is",
+   "was",
+   "were"
+  ],
+  "explain": "In reported speech, the tense usually moves back: am → was."
+ },
+ {
+  "topic": "Reported speech",
+  "prompt": "She said, \"I will come.\" → She said she ___ come.",
+  "answer": "would",
+  "options": [
+   "will",
+   "would",
+   "can"
+  ],
+  "explain": "will → would."
+ },
+ {
+  "topic": "Reported speech",
+  "prompt": "He asked me where I ___.",
+  "answer": "lived",
+  "options": [
+   "live",
+   "lived",
+   "did live"
+  ],
+  "explain": "Reported questions use statement word order and move the tense back."
+ },
+ {
+  "topic": "Reported speech",
+  "prompt": "She told me ___ late.",
+  "answer": "not to be",
+  "options": [
+   "don't be",
+   "not to be",
+   "to not being"
+  ],
+  "explain": "Reported commands: tell someone (not) to do something."
+ },
+ {
+  "topic": "Relative clauses",
+  "prompt": "The man ___ lives next door is a pilot.",
+  "answer": "who",
+  "options": [
+   "who",
+   "which",
+   "whose"
+  ],
+  "explain": "'Who' for people."
+ },
+ {
+  "topic": "Relative clauses",
+  "prompt": "This is the phone ___ I bought last week.",
+  "answer": "that",
+  "options": [
+   "who",
+   "that",
+   "whose"
+  ],
+  "explain": "'That' or 'which' for things."
+ },
+ {
+  "topic": "Relative clauses",
+  "prompt": "That's the girl ___ father is a famous singer.",
+  "answer": "whose",
+  "options": [
+   "who",
+   "which",
+   "whose"
+  ],
+  "explain": "'Whose' shows possession."
+ },
+ {
+  "topic": "Relative clauses",
+  "prompt": "This is the town ___ I grew up.",
+  "answer": "where",
+  "options": [
+   "which",
+   "where",
+   "when"
+  ],
+  "explain": "'Where' for places."
+ },
+ {
+  "topic": "Linking words",
+  "prompt": "I was tired, ___ I kept working.",
+  "answer": "but",
+  "options": [
+   "but",
+   "so",
+   "because"
+  ],
+  "explain": "'But' shows contrast."
+ },
+ {
+  "topic": "Linking words",
+  "prompt": "It was raining, ___ we took a taxi.",
+  "answer": "so",
+  "options": [
+   "but",
+   "so",
+   "although"
+  ],
+  "explain": "'So' shows a result."
+ },
+ {
+  "topic": "Linking words",
+  "prompt": "___ it was late, she continued studying.",
+  "answer": "Although",
+  "options": [
+   "Although",
+   "Because",
+   "Despite"
+  ],
+  "explain": "'Although' + clause shows contrast. ('Despite' needs a noun or -ing.)"
+ },
+ {
+  "topic": "Linking words",
+  "prompt": "___ the rain, we went for a walk.",
+  "answer": "Despite",
+  "options": [
+   "Although",
+   "Despite",
+   "Because"
+  ],
+  "explain": "'Despite' + noun."
+ },
+ {
+  "topic": "Linking words",
+  "prompt": "I stayed home ___ I was sick.",
+  "answer": "because",
+  "options": [
+   "because",
+   "so",
+   "but"
+  ],
+  "explain": "'Because' gives a reason."
+ },
+ {
+  "topic": "Linking words",
+  "prompt": "She's smart. ___, she works very hard.",
+  "answer": "Moreover",
+  "options": [
+   "However",
+   "Moreover",
+   "Therefore"
+  ],
+  "explain": "'Moreover' adds information."
+ },
+ {
+  "topic": "Linking words",
+  "prompt": "The plan was good. ___, it failed.",
+  "answer": "However",
+  "options": [
+   "However",
+   "Moreover",
+   "Therefore"
+  ],
+  "explain": "'However' shows contrast between sentences."
+ }
+]

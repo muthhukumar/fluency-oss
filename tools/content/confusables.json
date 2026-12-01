@@ -1,0 +1,563 @@
+[
+ {
+  "prompt": "The new rules will ___ everyone in the office.",
+  "answer": "affect",
+  "options": [
+   "affect",
+   "effect"
+  ],
+  "explain": "'Affect' is usually a verb (to influence). 'Effect' is usually a noun (a result)."
+ },
+ {
+  "prompt": "The medicine had a strong ___ on him.",
+  "answer": "effect",
+  "options": [
+   "affect",
+   "effect"
+  ],
+  "explain": "'Effect' is the noun — the result of something."
+ },
+ {
+  "prompt": "Please ___ my apology.",
+  "answer": "accept",
+  "options": [
+   "accept",
+   "except"
+  ],
+  "explain": "'Accept' means to receive or agree. 'Except' means 'not including'."
+ },
+ {
+  "prompt": "Everyone came ___ Priya.",
+  "answer": "except",
+  "options": [
+   "accept",
+   "except"
+  ],
+  "explain": "'Except' means 'apart from'."
+ },
+ {
+  "prompt": "I'd like some ___ on my resume.",
+  "answer": "advice",
+  "options": [
+   "advice",
+   "advise"
+  ],
+  "explain": "'Advice' (noun, ends with an 's' sound). 'Advise' (verb, ends with a 'z' sound)."
+ },
+ {
+  "prompt": "I ___ you to save some money every month.",
+  "answer": "advise",
+  "options": [
+   "advice",
+   "advise"
+  ],
+  "explain": "'Advise' is the verb."
+ },
+ {
+  "prompt": "The dog wagged ___ tail.",
+  "answer": "its",
+  "options": [
+   "its",
+   "it's"
+  ],
+  "explain": "'Its' is possessive. 'It's' = 'it is' or 'it has'."
+ },
+ {
+  "prompt": "___ raining again.",
+  "answer": "It's",
+  "options": [
+   "Its",
+   "It's"
+  ],
+  "explain": "'It's' is short for 'it is'."
+ },
+ {
+  "prompt": "They forgot ___ umbrellas.",
+  "answer": "their",
+  "options": [
+   "their",
+   "there",
+   "they're"
+  ],
+  "explain": "'Their' shows possession."
+ },
+ {
+  "prompt": "___ going to be late.",
+  "answer": "They're",
+  "options": [
+   "Their",
+   "There",
+   "They're"
+  ],
+  "explain": "'They're' = 'they are'."
+ },
+ {
+  "prompt": "Put the box over ___.",
+  "answer": "there",
+  "options": [
+   "their",
+   "there",
+   "they're"
+  ],
+  "explain": "'There' refers to a place."
+ },
+ {
+  "prompt": "___ phone is ringing.",
+  "answer": "Your",
+  "options": [
+   "Your",
+   "You're"
+  ],
+  "explain": "'Your' is possessive. 'You're' = 'you are'."
+ },
+ {
+  "prompt": "___ going to love this movie.",
+  "answer": "You're",
+  "options": [
+   "Your",
+   "You're"
+  ],
+  "explain": "'You're' = 'you are'."
+ },
+ {
+  "prompt": "This bag is heavier ___ that one.",
+  "answer": "than",
+  "options": [
+   "than",
+   "then"
+  ],
+  "explain": "'Than' is used for comparisons. 'Then' is about time."
+ },
+ {
+  "prompt": "First we ate, and ___ we watched a film.",
+  "answer": "then",
+  "options": [
+   "than",
+   "then"
+  ],
+  "explain": "'Then' means 'after that'."
+ },
+ {
+  "prompt": "Don't ___ your keys again!",
+  "answer": "lose",
+  "options": [
+   "lose",
+   "loose"
+  ],
+  "explain": "'Lose' (verb) means to misplace. 'Loose' (adjective) means not tight."
+ },
+ {
+  "prompt": "These trousers are too ___.",
+  "answer": "loose",
+  "options": [
+   "lose",
+   "loose"
+  ],
+  "explain": "'Loose' means not tight."
+ },
+ {
+  "prompt": "I ___ the shop on my way home.",
+  "answer": "passed",
+  "options": [
+   "passed",
+   "past"
+  ],
+  "explain": "'Passed' is the past tense of 'pass'. 'Past' refers to time before now."
+ },
+ {
+  "prompt": "In the ___, people wrote letters.",
+  "answer": "past",
+  "options": [
+   "passed",
+   "past"
+  ],
+  "explain": "'Past' is time gone by."
+ },
+ {
+  "prompt": "We need to ___ our prices.",
+  "answer": "raise",
+  "options": [
+   "raise",
+   "rise"
+  ],
+  "explain": "'Raise' needs an object (raise something). 'Rise' has no object (the sun rises)."
+ },
+ {
+  "prompt": "The sun will ___ at 6 a.m.",
+  "answer": "rise",
+  "options": [
+   "raise",
+   "rise"
+  ],
+  "explain": "'Rise' doesn't take an object."
+ },
+ {
+  "prompt": "I'm going to ___ down for a nap.",
+  "answer": "lie",
+  "options": [
+   "lie",
+   "lay"
+  ],
+  "explain": "'Lie' (no object) = to rest. 'Lay' (with object) = to put something down."
+ },
+ {
+  "prompt": "Please ___ the plates on the table.",
+  "answer": "lay",
+  "options": [
+   "lie",
+   "lay"
+  ],
+  "explain": "'Lay' takes an object — you lay something."
+ },
+ {
+  "prompt": "There are ___ cars on the road today.",
+  "answer": "fewer",
+  "options": [
+   "fewer",
+   "less"
+  ],
+  "explain": "'Fewer' for things you can count; 'less' for uncountable things."
+ },
+ {
+  "prompt": "I drink ___ coffee than before.",
+  "answer": "less",
+  "options": [
+   "fewer",
+   "less"
+  ],
+  "explain": "Coffee is uncountable, so use 'less'."
+ },
+ {
+  "prompt": "The ___ of the school gave a speech.",
+  "answer": "principal",
+  "options": [
+   "principal",
+   "principle"
+  ],
+  "explain": "'Principal' = head of a school or main. 'Principle' = a rule or belief."
+ },
+ {
+  "prompt": "Honesty is an important ___.",
+  "answer": "principle",
+  "options": [
+   "principal",
+   "principle"
+  ],
+  "explain": "'Principle' is a basic truth or rule."
+ },
+ {
+  "prompt": "I need to buy some ___ for writing letters.",
+  "answer": "stationery",
+  "options": [
+   "stationary",
+   "stationery"
+  ],
+  "explain": "'Stationery' (with e) = paper, pens. 'Stationary' (with a) = not moving."
+ },
+ {
+  "prompt": "The car remained ___ at the signal.",
+  "answer": "stationary",
+  "options": [
+   "stationary",
+   "stationery"
+  ],
+  "explain": "'Stationary' means not moving."
+ },
+ {
+  "prompt": "That jacket ___ you perfectly.",
+  "answer": "suits",
+  "options": [
+   "suits",
+   "suites"
+  ],
+  "explain": "'Suit' (verb) = look good on. A 'suite' is a set of rooms."
+ },
+ {
+  "prompt": "I ___ you a happy birthday.",
+  "answer": "wish",
+  "options": [
+   "wish",
+   "hope"
+  ],
+  "explain": "We 'wish someone something'. 'Hope' is followed by 'that' or 'to'."
+ },
+ {
+  "prompt": "Can you ___ me your pen?",
+  "answer": "lend",
+  "options": [
+   "lend",
+   "borrow"
+  ],
+  "explain": "You 'lend' something to someone; you 'borrow' something from someone."
+ },
+ {
+  "prompt": "Can I ___ your charger for a minute?",
+  "answer": "borrow",
+  "options": [
+   "lend",
+   "borrow"
+  ],
+  "explain": "'Borrow' = take something for a short time."
+ },
+ {
+  "prompt": "Did you ___ the news?",
+  "answer": "hear",
+  "options": [
+   "hear",
+   "listen"
+  ],
+  "explain": "'Hear' happens naturally; 'listen' (to) is active attention."
+ },
+ {
+  "prompt": "Please ___ to me carefully.",
+  "answer": "listen",
+  "options": [
+   "hear",
+   "listen"
+  ],
+  "explain": "'Listen to' means paying attention to sound."
+ },
+ {
+  "prompt": "Can you ___ me how to get to the station?",
+  "answer": "tell",
+  "options": [
+   "tell",
+   "say"
+  ],
+  "explain": "'Tell' takes a person (tell me). 'Say' doesn't (say something)."
+ },
+ {
+  "prompt": "What did she ___ about the plan?",
+  "answer": "say",
+  "options": [
+   "tell",
+   "say"
+  ],
+  "explain": "'Say something' — no person directly after."
+ },
+ {
+  "prompt": "I'll ___ a decision tomorrow.",
+  "answer": "make",
+  "options": [
+   "make",
+   "do"
+  ],
+  "explain": "'Make a decision', 'make a mistake', 'make money'."
+ },
+ {
+  "prompt": "I need to ___ my homework.",
+  "answer": "do",
+  "options": [
+   "make",
+   "do"
+  ],
+  "explain": "'Do homework', 'do the dishes', 'do exercise'."
+ },
+ {
+  "prompt": "Let's ___ a break.",
+  "answer": "take",
+  "options": [
+   "take",
+   "make"
+  ],
+  "explain": "'Take a break', 'take a photo', 'take a shower'."
+ },
+ {
+  "prompt": "I've ___ in Chennai for five years.",
+  "answer": "lived",
+  "options": [
+   "lived",
+   "stayed"
+  ],
+  "explain": "'Live' = your home. 'Stay' = a temporary visit (hotel, friend's house)."
+ },
+ {
+  "prompt": "We ___ at a hotel near the beach.",
+  "answer": "stayed",
+  "options": [
+   "lived",
+   "stayed"
+  ],
+  "explain": "'Stay' is temporary."
+ },
+ {
+  "prompt": "I've ___ working here since 2020.",
+  "answer": "been",
+  "options": [
+   "been",
+   "being"
+  ],
+  "explain": "'Have been' (present perfect). 'Being' is the -ing form."
+ },
+ {
+  "prompt": "She speaks English very ___.",
+  "answer": "well",
+  "options": [
+   "good",
+   "well"
+  ],
+  "explain": "'Well' is an adverb (describes a verb). 'Good' is an adjective."
+ },
+ {
+  "prompt": "That's a ___ idea.",
+  "answer": "good",
+  "options": [
+   "good",
+   "well"
+  ],
+  "explain": "'Good' describes a noun."
+ },
+ {
+  "prompt": "I'm ___ excited about the trip.",
+  "answer": "really",
+  "options": [
+   "real",
+   "really"
+  ],
+  "explain": "'Really' (adverb) modifies the adjective 'excited'."
+ },
+ {
+  "prompt": "Who's going to ___ the meeting?",
+  "answer": "lead",
+  "options": [
+   "lead",
+   "led"
+  ],
+  "explain": "'Lead' (present), 'led' (past)."
+ },
+ {
+  "prompt": "She ___ the team to victory last year.",
+  "answer": "led",
+  "options": [
+   "lead",
+   "led"
+  ],
+  "explain": "Past tense of 'lead' is 'led'."
+ },
+ {
+  "prompt": "I'll ___ you at the gate.",
+  "answer": "meet",
+  "options": [
+   "meet",
+   "meat"
+  ],
+  "explain": "'Meet' = see someone. 'Meat' = food from animals."
+ },
+ {
+  "prompt": "Can you ___ me a favour?",
+  "answer": "do",
+  "options": [
+   "do",
+   "make"
+  ],
+  "explain": "We say 'do someone a favour'."
+ },
+ {
+  "prompt": "The weather was ___ hot that we stayed inside.",
+  "answer": "so",
+  "options": [
+   "so",
+   "such"
+  ],
+  "explain": "'So' + adjective; 'such' + (a) + adjective + noun."
+ },
+ {
+  "prompt": "It was ___ a hot day that we stayed inside.",
+  "answer": "such",
+  "options": [
+   "so",
+   "such"
+  ],
+  "explain": "'Such a' + adjective + noun."
+ },
+ {
+  "prompt": "He walked ___ the room without saying a word.",
+  "answer": "into",
+  "options": [
+   "in",
+   "into"
+  ],
+  "explain": "'Into' shows movement from outside to inside."
+ },
+ {
+  "prompt": "I ___ to the gym every morning.",
+  "answer": "go",
+  "options": [
+   "go",
+   "come"
+  ],
+  "explain": "'Go' = move away from where you are now."
+ },
+ {
+  "prompt": "Is this seat ___?",
+  "answer": "free",
+  "options": [
+   "free",
+   "empty"
+  ],
+  "explain": "We ask if a seat is 'free' (available). 'Empty' means nothing inside."
+ },
+ {
+  "prompt": "I'll call you ___ I reach home.",
+  "answer": "when",
+  "options": [
+   "when",
+   "if"
+  ],
+  "explain": "'When' for something sure to happen; 'if' for something possible."
+ },
+ {
+  "prompt": "___ it rains, we'll stay inside.",
+  "answer": "If",
+  "options": [
+   "When",
+   "If"
+  ],
+  "explain": "Rain isn't certain, so use 'if'."
+ },
+ {
+  "prompt": "There's a ___ of water on the floor.",
+  "answer": "lot",
+  "options": [
+   "lot",
+   "lots"
+  ],
+  "explain": "'A lot of' — or 'lots of' without 'a'."
+ },
+ {
+  "prompt": "I've ___ finished my work.",
+  "answer": "already",
+  "options": [
+   "already",
+   "all ready"
+  ],
+  "explain": "'Already' = before now. 'All ready' = completely prepared."
+ },
+ {
+  "prompt": "We are ___ to leave.",
+  "answer": "all ready",
+  "options": [
+   "already",
+   "all ready"
+  ],
+  "explain": "'All ready' = everyone is prepared."
+ },
+ {
+  "prompt": "I ___ want to go to the party.",
+  "answer": "don't",
+  "options": [
+   "don't",
+   "doesn't"
+  ],
+  "explain": "'I/you/we/they don't'; 'he/she/it doesn't'."
+ },
+ {
+  "prompt": "The ___ is beautiful in the hills.",
+  "answer": "scenery",
+  "options": [
+   "scenery",
+   "sceneries"
+  ],
+  "explain": "'Scenery' is uncountable — no plural."
+ }
+]
